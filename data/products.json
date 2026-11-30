@@ -484,11 +484,6 @@
     "url": "https://labelsfashion.com/products/beta-sv-jkt-m-x00001028-tatsu-mantis",
     "source": "Labels Fashion - Page 1"
   },
-  "https://labelsfashion.com/products/x000009684-beta-sl-jacket-m-002291-black-1": {
-    "name": "Beta SL Jacket M",
-    "url": "https://labelsfashion.com/products/x000009684-beta-sl-jacket-m-002291-black-1",
-    "source": "Labels Fashion - Page 1"
-  },
   "https://labelsfashion.com/products/mantis-waistpack-x000008973-24k-black": {
     "name": "Mantis 2 Waist Pack",
     "url": "https://labelsfashion.com/products/mantis-waistpack-x000008973-24k-black",
@@ -637,6 +632,11 @@
   "https://labelsfashion.com/products/atom-hdy-m-x000009556-black": {
     "name": "Atom Hoody M",
     "url": "https://labelsfashion.com/products/atom-hdy-m-x000009556-black",
+    "source": "Labels Fashion - Page 1"
+  },
+  "https://labelsfashion.com/products/x000009684-beta-sl-jacket-m-002291-black-1": {
+    "name": "Beta SL Jacket M",
+    "url": "https://labelsfashion.com/products/x000009684-beta-sl-jacket-m-002291-black-1",
     "source": "Labels Fashion - Page 1"
   },
   "https://www.behindthepines.eu/products/beyond-medals-pro-tech-jacket-3l-l-blue": {
