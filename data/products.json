@@ -399,11 +399,6 @@
     "url": "https://lelabostore.com/en/products/arcteryx-veste-squamish-violette",
     "source": "Le Labo Store"
   },
-  "https://lelabostore.com/en/products/arcteryx-veste-gamma-mx-m-noire": {
-    "name": "GAMMA MX M BLACK JACKET",
-    "url": "https://lelabostore.com/en/products/arcteryx-veste-gamma-mx-m-noire",
-    "source": "Le Labo Store"
-  },
   "https://lelabostore.com/en/products/arcteryx-veste-kyanite-m-noire": {
     "name": "KYANITE M BLACK JACKET",
     "url": "https://lelabostore.com/en/products/arcteryx-veste-kyanite-m-noire",
@@ -457,6 +452,11 @@
   "https://lelabostore.com/en/products/casquette-gamma-5-panel-noire-copie": {
     "name": "BLACK GAMMA 5 PANEL CAP",
     "url": "https://lelabostore.com/en/products/casquette-gamma-5-panel-noire-copie",
+    "source": "Le Labo Store"
+  },
+  "https://lelabostore.com/en/products/gants-venta-noirs-copie": {
+    "name": "BLACK VENTA GLOVES",
+    "url": "https://lelabostore.com/en/products/gants-venta-noirs-copie",
     "source": "Le Labo Store"
   },
   "https://lelabostore.com/en/policies/terms-of-sale": {
