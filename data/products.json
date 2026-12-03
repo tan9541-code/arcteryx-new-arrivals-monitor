@@ -474,6 +474,11 @@
     "url": "https://labelsfashion.com/products/beta-ar-jkt-x000011062-black",
     "source": "Labels Fashion - Page 1"
   },
+  "https://labelsfashion.com/products/beta-sv-jkt-m-x00001028-tatsu-mantis": {
+    "name": "Beta SV Jacket M",
+    "url": "https://labelsfashion.com/products/beta-sv-jkt-m-x00001028-tatsu-mantis",
+    "source": "Labels Fashion - Page 1"
+  },
   "https://labelsfashion.com/products/mantis-waistpack-x000008973-24k-black": {
     "name": "Mantis 2 Waist Pack",
     "url": "https://labelsfashion.com/products/mantis-waistpack-x000008973-24k-black",
@@ -592,6 +597,11 @@
   "https://labelsfashion.com/products/beta-jkt-m-x000010868-black": {
     "name": "Beta Jacket M",
     "url": "https://labelsfashion.com/products/beta-jkt-m-x000010868-black",
+    "source": "Labels Fashion - Page 1"
+  },
+  "https://labelsfashion.com/products/beta-ar-jkt-m-x000011062-nucl-lrch": {
+    "name": "Beta Ar Jacket M",
+    "url": "https://labelsfashion.com/products/beta-ar-jkt-m-x000011062-nucl-lrch",
     "source": "Labels Fashion - Page 1"
   },
   "https://labelsfashion.com/products/beta-ar-jkt-m-x000011062-cloudvoid": {
