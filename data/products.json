@@ -44,6 +44,31 @@
     "url": "https://vallgatan12.com/en/products/izipizi-e-sun-blue-tortoise-soft",
     "source": "Vallgatan 12 - Page 2"
   },
+  "https://vallgatan12.com/en/products/atom-jacket-w-alpine-rose": {
+    "name": "Atom Jacket W Alpine Rose",
+    "url": "https://vallgatan12.com/en/products/atom-jacket-w-alpine-rose",
+    "source": "Vallgatan 12 - Page 1"
+  },
+  "https://vallgatan12.com/en/products/arcteryx-bird-word-toque-orca": {
+    "name": "Bird Word Toque Orca",
+    "url": "https://vallgatan12.com/en/products/arcteryx-bird-word-toque-orca",
+    "source": "Vallgatan 12 - Page 1"
+  },
+  "https://vallgatan12.com/en/products/arcteryx-atom-hoody-m-black": {
+    "name": "Atom Hoody M Black",
+    "url": "https://vallgatan12.com/en/products/arcteryx-atom-hoody-m-black",
+    "source": "Vallgatan 12 - Page 1"
+  },
+  "https://vallgatan12.com/en/products/arcteryx-cerium-vest-m-black": {
+    "name": "Cerium Vest M Black",
+    "url": "https://vallgatan12.com/en/products/arcteryx-cerium-vest-m-black",
+    "source": "Vallgatan 12 - Page 1"
+  },
+  "https://vallgatan12.com/en/products/arcteryx-cerium-hoody-m-mongoose": {
+    "name": "Cerium Hoody M Mongoose",
+    "url": "https://vallgatan12.com/en/products/arcteryx-cerium-hoody-m-mongoose",
+    "source": "Vallgatan 12 - Page 1"
+  },
   "https://vallgatan12.com/en/products/arcteryx-atom-hoody-m-mongoosebracken": {
     "name": "Atom Hoody M Mongoose/Bracken",
     "url": "https://vallgatan12.com/en/products/arcteryx-atom-hoody-m-mongoosebracken",
@@ -159,31 +184,6 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-gamma-pant-m-black",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/arcteryx-kragg-cotton-lithographica-ss-m-black": {
-    "name": "Kragg Cotton Lithographica SS M Black",
-    "url": "https://vallgatan12.com/en/products/arcteryx-kragg-cotton-lithographica-ss-m-black",
-    "source": "Vallgatan 12 - Page 1"
-  },
-  "https://vallgatan12.com/en/products/arcteryx-gamma-lightweight-hoody-m-dk-stratus": {
-    "name": "Gamma Lightweight Hoody M Dk Stratus",
-    "url": "https://vallgatan12.com/en/products/arcteryx-gamma-lightweight-hoody-m-dk-stratus",
-    "source": "Vallgatan 12 - Page 1"
-  },
-  "https://vallgatan12.com/en/products/arcteryx-squamish-hoody-m-sea-salt": {
-    "name": "Squamish Hoody M Sea Salt",
-    "url": "https://vallgatan12.com/en/products/arcteryx-squamish-hoody-m-sea-salt",
-    "source": "Vallgatan 12 - Page 1"
-  },
-  "https://vallgatan12.com/en/products/arcteryx-clarkia-cotton-pant-w-wide-leg-mongoose": {
-    "name": "Clarkia Cotton Pant W Wide Leg Mongoose",
-    "url": "https://vallgatan12.com/en/products/arcteryx-clarkia-cotton-pant-w-wide-leg-mongoose",
-    "source": "Vallgatan 12 - Page 1"
-  },
-  "https://vallgatan12.com/en/products/arcteryx-beta-sl-jacket-m-nucleus": {
-    "name": "Beta SL Jacket M Nucleus",
-    "url": "https://vallgatan12.com/en/products/arcteryx-beta-sl-jacket-m-nucleus",
-    "source": "Vallgatan 12 - Page 1"
-  },
   "https://vallgatan12.com/en/policies/privacy-policy": {
     "name": "Privacy Policy",
     "url": "https://vallgatan12.com/en/policies/privacy-policy",
@@ -197,6 +197,31 @@
   "https://vallgatan12.com/en/policies/terms-of-service": {
     "name": "Terms of Use",
     "url": "https://vallgatan12.com/en/policies/terms-of-service",
+    "source": "Vallgatan 12 - Page 2"
+  },
+  "https://vallgatan12.com/en/products/arcteryx-kragg-cotton-lithographica-ss-m-black": {
+    "name": "Kragg Cotton Lithographica SS M Black",
+    "url": "https://vallgatan12.com/en/products/arcteryx-kragg-cotton-lithographica-ss-m-black",
+    "source": "Vallgatan 12 - Page 2"
+  },
+  "https://vallgatan12.com/en/products/arcteryx-gamma-lightweight-hoody-m-dk-stratus": {
+    "name": "Gamma Lightweight Hoody M Dk Stratus",
+    "url": "https://vallgatan12.com/en/products/arcteryx-gamma-lightweight-hoody-m-dk-stratus",
+    "source": "Vallgatan 12 - Page 2"
+  },
+  "https://vallgatan12.com/en/products/arcteryx-squamish-hoody-m-sea-salt": {
+    "name": "Squamish Hoody M Sea Salt",
+    "url": "https://vallgatan12.com/en/products/arcteryx-squamish-hoody-m-sea-salt",
+    "source": "Vallgatan 12 - Page 2"
+  },
+  "https://vallgatan12.com/en/products/arcteryx-clarkia-cotton-pant-w-wide-leg-mongoose": {
+    "name": "Clarkia Cotton Pant W Wide Leg Mongoose",
+    "url": "https://vallgatan12.com/en/products/arcteryx-clarkia-cotton-pant-w-wide-leg-mongoose",
+    "source": "Vallgatan 12 - Page 2"
+  },
+  "https://vallgatan12.com/en/products/arcteryx-beta-sl-jacket-m-nucleus": {
+    "name": "Beta SL Jacket M Nucleus",
+    "url": "https://vallgatan12.com/en/products/arcteryx-beta-sl-jacket-m-nucleus",
     "source": "Vallgatan 12 - Page 2"
   },
   "https://vallgatan12.com/en/products/arcteryx-beta-sl-jacket-m-cloud": {
