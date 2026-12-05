@@ -149,11 +149,6 @@
     "url": "https://vallgatan12.com/en/products/naya-cropped-jacket-w-black",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/bird-head-toque-sea-salt-kasumi": {
-    "name": "Bird Head Toque Sea Salt/Kasumi",
-    "url": "https://vallgatan12.com/en/products/bird-head-toque-sea-salt-kasumi",
-    "source": "Vallgatan 12 - Page 1"
-  },
   "https://vallgatan12.com/en/products/arcteryx-kragg-cotton-logo-ss-m-24k-black": {
     "name": "Kragg Cotton Logo SS M 24K Black",
     "url": "https://vallgatan12.com/en/products/arcteryx-kragg-cotton-logo-ss-m-24k-black",
@@ -184,6 +179,11 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-gamma-pant-m-black",
     "source": "Vallgatan 12 - Page 1"
   },
+  "https://vallgatan12.com/en/products/arcteryx-kragg-cotton-lithographica-ss-m-black": {
+    "name": "Kragg Cotton Lithographica SS M Black",
+    "url": "https://vallgatan12.com/en/products/arcteryx-kragg-cotton-lithographica-ss-m-black",
+    "source": "Vallgatan 12 - Page 1"
+  },
   "https://vallgatan12.com/en/policies/privacy-policy": {
     "name": "Privacy Policy",
     "url": "https://vallgatan12.com/en/policies/privacy-policy",
@@ -197,11 +197,6 @@
   "https://vallgatan12.com/en/policies/terms-of-service": {
     "name": "Terms of Use",
     "url": "https://vallgatan12.com/en/policies/terms-of-service",
-    "source": "Vallgatan 12 - Page 2"
-  },
-  "https://vallgatan12.com/en/products/arcteryx-kragg-cotton-lithographica-ss-m-black": {
-    "name": "Kragg Cotton Lithographica SS M Black",
-    "url": "https://vallgatan12.com/en/products/arcteryx-kragg-cotton-lithographica-ss-m-black",
     "source": "Vallgatan 12 - Page 2"
   },
   "https://vallgatan12.com/en/products/arcteryx-gamma-lightweight-hoody-m-dk-stratus": {
@@ -304,6 +299,11 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black",
     "source": "Vallgatan 12 - Page 2"
   },
+  "https://vallgatan12.com/en/products/bird-head-toque-sea-salt-kasumi": {
+    "name": "Bird Head Toque Sea Salt/Kasumi",
+    "url": "https://vallgatan12.com/en/products/bird-head-toque-sea-salt-kasumi",
+    "source": "Vallgatan 12 - Page 2"
+  },
   "https://www.ka-yo.com/hk/en/l/sale": {
     "name": "FREE EU SHIPPING OVER €150 →",
     "url": "https://www.ka-yo.com/hk/en/l/sale",
@@ -372,96 +372,6 @@
   "https://lelabostore.com/en/products/carte-cadeau": {
     "name": "Gift Card",
     "url": "https://lelabostore.com/en/products/carte-cadeau",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/arcteryx-veste-alpha-sv-jaune": {
-    "name": "ALPHA SV YELLOW JACKET",
-    "url": "https://lelabostore.com/en/products/arcteryx-veste-alpha-sv-jaune",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/arcteryx-veste-beta-sl-gris-fonce": {
-    "name": "BETA SL JACKET DARK GREY",
-    "url": "https://lelabostore.com/en/products/arcteryx-veste-beta-sl-gris-fonce",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/arcteryx-veste-beta-sl-noire": {
-    "name": "BETA SL BLACK JACKET",
-    "url": "https://lelabostore.com/en/products/arcteryx-veste-beta-sl-noire",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/arcteryx-veste-beta-mongoose": {
-    "name": "BETA MONGOOSE JACKET",
-    "url": "https://lelabostore.com/en/products/arcteryx-veste-beta-mongoose",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/arcteryx-veste-atom-hoody-m-vert-fonce": {
-    "name": "ATOM HOODY M JACKET DARK GREEN",
-    "url": "https://lelabostore.com/en/products/arcteryx-veste-atom-hoody-m-vert-fonce",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/arcteryx-veste-squamish-violette": {
-    "name": "SQUAMISH PURPLE JACKET",
-    "url": "https://lelabostore.com/en/products/arcteryx-veste-squamish-violette",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/arcteryx-veste-kyanite-m-noire": {
-    "name": "KYANITE M BLACK JACKET",
-    "url": "https://lelabostore.com/en/products/arcteryx-veste-kyanite-m-noire",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/arcteryx-polaire-zip-hoody-embleme-beige": {
-    "name": "FLEECE ZIP HOODY EMBLEME BEIGE",
-    "url": "https://lelabostore.com/en/products/arcteryx-polaire-zip-hoody-embleme-beige",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/arcteryx-pantalon-gamma-jogger-noir": {
-    "name": "GAMMA JOGGER BLACK TROUSERS",
-    "url": "https://lelabostore.com/en/products/arcteryx-pantalon-gamma-jogger-noir",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/arcteryx-bonnet-bird-renegade-et-rose": {
-    "name": "BIRD RENEGADE AND PINK BEANIE",
-    "url": "https://lelabostore.com/en/products/arcteryx-bonnet-bird-renegade-et-rose",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/arcteryx-bonnet-grotto-solitude-et-void": {
-    "name": "BEANIE GROTTO SOLITUDE AND VOID",
-    "url": "https://lelabostore.com/en/products/arcteryx-bonnet-grotto-solitude-et-void",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/arcteryx-t-shirt-kragg-cotton-logo-ss-blanc": {
-    "name": "T-SHIRT KRAGG COTTON LOGO SS WHITE",
-    "url": "https://lelabostore.com/en/products/arcteryx-t-shirt-kragg-cotton-logo-ss-blanc",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/arcteryx-t-shirt-kragg-cotton-emblem-crew-ss-noir": {
-    "name": "T-SHIRT KRAGG COTTON EMBLEM CREW SS BLACK",
-    "url": "https://lelabostore.com/en/products/arcteryx-t-shirt-kragg-cotton-emblem-crew-ss-noir",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/arcteryx-t-shirt-kragg-cotton-emblem-crew-ss-blanc": {
-    "name": "T-SHIRT KRAGG COTTON EMBLEM CREW SS WHITE",
-    "url": "https://lelabostore.com/en/products/arcteryx-t-shirt-kragg-cotton-emblem-crew-ss-blanc",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/arcteryx-veste-cerium-hoody-sv-noire": {
-    "name": "CERIUM HOODY SV BLACK JACKET",
-    "url": "https://lelabostore.com/en/products/arcteryx-veste-cerium-hoody-sv-noire",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/arcteryx-bonnet-grotto-black-et-void": {
-    "name": "BEANIE GROTTO BLACK AND VOID",
-    "url": "https://lelabostore.com/en/products/arcteryx-bonnet-grotto-black-et-void",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/casquette-gamma-5-panel-noire-copie": {
-    "name": "BLACK GAMMA 5 PANEL CAP",
-    "url": "https://lelabostore.com/en/products/casquette-gamma-5-panel-noire-copie",
-    "source": "Le Labo Store"
-  },
-  "https://lelabostore.com/en/products/gants-venta-noirs-copie": {
-    "name": "BLACK VENTA GLOVES",
-    "url": "https://lelabostore.com/en/products/gants-venta-noirs-copie",
     "source": "Le Labo Store"
   },
   "https://lelabostore.com/en/policies/terms-of-sale": {
