@@ -364,16 +364,6 @@
     "url": "https://lelabostore.com/en/policies/refund-policy",
     "source": "Le Labo Store"
   },
-  "https://labelsfashion.com/products/macai-down-jkt-m-x000010942-black": {
-    "name": "Macai Down Jacket M",
-    "url": "https://labelsfashion.com/products/macai-down-jkt-m-x000010942-black",
-    "source": "Labels Fashion - Page 1"
-  },
-  "https://labelsfashion.com/products/macai-down-jkt-m-x000010942-dark-jade-mongoose": {
-    "name": "Macai Down Jacket M",
-    "url": "https://labelsfashion.com/products/macai-down-jkt-m-x000010942-dark-jade-mongoose",
-    "source": "Labels Fashion - Page 1"
-  },
   "https://labelsfashion.com/products/therme-down-jkt-m-x000009915-mongoose": {
     "name": "Therme Down Jacket M",
     "url": "https://labelsfashion.com/products/therme-down-jkt-m-x000009915-mongoose",
@@ -397,6 +387,16 @@
   "https://labelsfashion.com/products/beta-sv-jkt-m-x00001028-tatsu-mantis": {
     "name": "Beta SV Jacket M",
     "url": "https://labelsfashion.com/products/beta-sv-jkt-m-x00001028-tatsu-mantis",
+    "source": "Labels Fashion - Page 1"
+  },
+  "https://labelsfashion.com/products/macai-down-jkt-m-x000010942-black": {
+    "name": "Macai Down Jacket M",
+    "url": "https://labelsfashion.com/products/macai-down-jkt-m-x000010942-black",
+    "source": "Labels Fashion - Page 1"
+  },
+  "https://labelsfashion.com/products/macai-down-jkt-m-x000010942-dark-jade-mongoose": {
+    "name": "Macai Down Jacket M",
+    "url": "https://labelsfashion.com/products/macai-down-jkt-m-x000010942-dark-jade-mongoose",
     "source": "Labels Fashion - Page 1"
   },
   "https://www.behindthepines.eu/products/beyond-medals-pro-tech-jacket-3l-l-blue": {
