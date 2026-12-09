@@ -64,11 +64,6 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-cronin-insulated-overshirt-m-black",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/arcteryx-atom-hoody-w-black": {
-    "name": "Atom Hoody W Black",
-    "url": "https://vallgatan12.com/en/products/arcteryx-atom-hoody-w-black",
-    "source": "Vallgatan 12 - Page 1"
-  },
   "https://vallgatan12.com/en/products/arcteryx-covert-cardigan-m-mongooseheather": {
     "name": "Covert Cardigan M Mongoose/Heather",
     "url": "https://vallgatan12.com/en/products/arcteryx-covert-cardigan-m-mongooseheather",
@@ -184,6 +179,11 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-beta-sl-jacket-m-nucleus",
     "source": "Vallgatan 12 - Page 1"
   },
+  "https://vallgatan12.com/en/products/arcteryx-beta-sl-jacket-m-cloud": {
+    "name": "Beta SL Jacket M Cloud",
+    "url": "https://vallgatan12.com/en/products/arcteryx-beta-sl-jacket-m-cloud",
+    "source": "Vallgatan 12 - Page 1"
+  },
   "https://vallgatan12.com/en/policies/privacy-policy": {
     "name": "Privacy Policy",
     "url": "https://vallgatan12.com/en/policies/privacy-policy",
@@ -197,11 +197,6 @@
   "https://vallgatan12.com/en/policies/terms-of-service": {
     "name": "Terms of Use",
     "url": "https://vallgatan12.com/en/policies/terms-of-service",
-    "source": "Vallgatan 12 - Page 2"
-  },
-  "https://vallgatan12.com/en/products/arcteryx-beta-sl-jacket-m-cloud": {
-    "name": "Beta SL Jacket M Cloud",
-    "url": "https://vallgatan12.com/en/products/arcteryx-beta-sl-jacket-m-cloud",
     "source": "Vallgatan 12 - Page 2"
   },
   "https://vallgatan12.com/en/products/arcteryx-beta-sl-jacket-m-black": {
@@ -282,6 +277,11 @@
   "https://vallgatan12.com/en/products/bird-head-toque-sea-salt-kasumi": {
     "name": "Bird Head Toque Sea Salt/Kasumi",
     "url": "https://vallgatan12.com/en/products/bird-head-toque-sea-salt-kasumi",
+    "source": "Vallgatan 12 - Page 2"
+  },
+  "https://vallgatan12.com/en/products/arcteryx-atom-hoody-w-black": {
+    "name": "Atom Hoody W Black",
+    "url": "https://vallgatan12.com/en/products/arcteryx-atom-hoody-w-black",
     "source": "Vallgatan 12 - Page 2"
   },
   "https://www.ka-yo.com/hk/en/l/ka-yo-system": {
@@ -453,50 +453,5 @@
     "name": "Digital gift card",
     "url": "https://www.behindthepines.eu/products/behind-the-pines-giftcard",
     "source": "Behind the Pines - Page 2"
-  },
-  "https://www.liviosport.it/en/content/10-shops": {
-    "name": "Our Shops",
-    "url": "https://www.liviosport.it/en/content/10-shops",
-    "source": "Livio Sport - Page 4"
-  },
-  "https://www.liviosport.it/en/content/9-privacy-policy": {
-    "name": "Privacy Policy",
-    "url": "https://www.liviosport.it/en/content/9-privacy-policy",
-    "source": "Livio Sport - Page 4"
-  },
-  "https://www.liviosport.it/en/content/1-delivery": {
-    "name": "Delivery",
-    "url": "https://www.liviosport.it/en/content/1-delivery",
-    "source": "Livio Sport - Page 4"
-  },
-  "https://www.liviosport.it/en/content/5-secure-payment": {
-    "name": "Secure Payment",
-    "url": "https://www.liviosport.it/en/content/5-secure-payment",
-    "source": "Livio Sport - Page 4"
-  },
-  "https://www.liviosport.it/en/content/3-terms-of-use": {
-    "name": "General Conditions of Sale",
-    "url": "https://www.liviosport.it/en/content/3-terms-of-use",
-    "source": "Livio Sport - Page 4"
-  },
-  "https://www.liviosport.it/en/content/12-size-guide": {
-    "name": "Size Guide",
-    "url": "https://www.liviosport.it/en/content/12-size-guide",
-    "source": "Livio Sport - Page 4"
-  },
-  "https://www.liviosport.it/en/content/6-return-policy": {
-    "name": "Return",
-    "url": "https://www.liviosport.it/en/content/6-return-policy",
-    "source": "Livio Sport - Page 4"
-  },
-  "https://www.liviosport.it/en/content/2-legal": {
-    "name": "Legal Notes",
-    "url": "https://www.liviosport.it/en/content/2-legal",
-    "source": "Livio Sport - Page 4"
-  },
-  "https://www.liviosport.it/it/content/13-credits": {
-    "name": "Credits",
-    "url": "https://www.liviosport.it/it/content/13-credits",
-    "source": "Livio Sport - Page 4"
   }
 }
