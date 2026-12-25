@@ -19,14 +19,14 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-cerium-vest-m-black",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/beta-sl-jacket-w-night-rose": {
-    "name": "Beta SL Jacket W Night Rose",
-    "url": "https://vallgatan12.com/en/products/beta-sl-jacket-w-night-rose",
-    "source": "Vallgatan 12 - Page 1"
-  },
   "https://vallgatan12.com/en/products/gamma-jacket-m-black": {
     "name": "Gamma Jacket M Black",
     "url": "https://vallgatan12.com/en/products/gamma-jacket-m-black",
+    "source": "Vallgatan 12 - Page 1"
+  },
+  "https://vallgatan12.com/en/products/beta-sl-jacket-w-night-rose": {
+    "name": "Beta SL Jacket W Night Rose",
+    "url": "https://vallgatan12.com/en/products/beta-sl-jacket-w-night-rose",
     "source": "Vallgatan 12 - Page 1"
   },
   "https://vallgatan12.com/en/products/covert-vest-m-dark-jade-heather": {
@@ -34,9 +34,9 @@
     "url": "https://vallgatan12.com/en/products/covert-vest-m-dark-jade-heather",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/arcteryx-atom-hoody-m-black": {
-    "name": "Atom Hoody M Black",
-    "url": "https://vallgatan12.com/en/products/arcteryx-atom-hoody-m-black",
+  "https://vallgatan12.com/en/products/arcteryx-norvan-ld-4-gtx-shoes-m-blackblack": {
+    "name": "Norvan Ld 4 Gtx Shoes M Black/Black",
+    "url": "https://vallgatan12.com/en/products/arcteryx-norvan-ld-4-gtx-shoes-m-blackblack",
     "source": "Vallgatan 12 - Page 1"
   },
   "https://vallgatan12.com/en/products/grotto-toque-alpine-blue-black-sapphire": {
@@ -64,14 +64,9 @@
     "url": "https://vallgatan12.com/en/products/bird-head-toque-nucleus-mongoose",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/arcteryx-postour-boots-m-sl-ultimagraphite": {
-    "name": "Postour Boots M SL Ultima/Graphite",
-    "url": "https://vallgatan12.com/en/products/arcteryx-postour-boots-m-sl-ultimagraphite",
-    "source": "Vallgatan 12 - Page 1"
-  },
-  "https://vallgatan12.com/en/products/arcteryx-covert-cardigan-m-mongooseheather": {
-    "name": "Covert Cardigan M Mongoose/Heather",
-    "url": "https://vallgatan12.com/en/products/arcteryx-covert-cardigan-m-mongooseheather",
+  "https://vallgatan12.com/en/products/arcteryx-atom-hoody-m-black": {
+    "name": "Atom Hoody M Black",
+    "url": "https://vallgatan12.com/en/products/arcteryx-atom-hoody-m-black",
     "source": "Vallgatan 12 - Page 1"
   },
   "https://vallgatan12.com/en/products/arcteryx-bird-word-toque-24k-black": {
@@ -79,24 +74,29 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-bird-word-toque-24k-black",
     "source": "Vallgatan 12 - Page 1"
   },
+  "https://vallgatan12.com/en/products/arcteryx-covert-cardigan-m-mongooseheather": {
+    "name": "Covert Cardigan M Mongoose/Heather",
+    "url": "https://vallgatan12.com/en/products/arcteryx-covert-cardigan-m-mongooseheather",
+    "source": "Vallgatan 12 - Page 1"
+  },
+  "https://vallgatan12.com/en/products/arcteryx-postour-boots-m-sl-ultimagraphite": {
+    "name": "Postour Boots M SL Ultima/Graphite",
+    "url": "https://vallgatan12.com/en/products/arcteryx-postour-boots-m-sl-ultimagraphite",
+    "source": "Vallgatan 12 - Page 1"
+  },
   "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-mongoose": {
     "name": "Beta Jacket M Mongoose",
     "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-mongoose",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/arcteryx-norvan-ld-4-gtx-shoes-m-blackblack": {
-    "name": "Norvan Ld 4 Gtx Shoes M Black/Black",
-    "url": "https://vallgatan12.com/en/products/arcteryx-norvan-ld-4-gtx-shoes-m-blackblack",
+  "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-alpine-rose-ii": {
+    "name": "Beta Jacket W Alpine Rose II",
+    "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-alpine-rose-ii",
     "source": "Vallgatan 12 - Page 1"
   },
   "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black": {
     "name": "Beta Jacket M Black",
     "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black",
-    "source": "Vallgatan 12 - Page 1"
-  },
-  "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-alpine-rose-ii": {
-    "name": "Beta Jacket W Alpine Rose II",
-    "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-alpine-rose-ii",
     "source": "Vallgatan 12 - Page 1"
   },
   "https://vallgatan12.com/en/products/arcteryx-squamish-hoody-m-black-sapphire": {
@@ -579,6 +579,11 @@
     "url": "https://graduatestore.fr/en/jacket/32177-arc-teryx-gamma-mx-hoodie-dark-jade.html",
     "source": "Graduate Store"
   },
+  "https://graduatestore.fr/en/jacket/32136-arc-teryx-atom-jacket-mongoose.html": {
+    "name": "SOLD OUT",
+    "url": "https://graduatestore.fr/en/jacket/32136-arc-teryx-atom-jacket-mongoose.html",
+    "source": "Graduate Store"
+  },
   "https://graduatestore.fr/en/headwear/32109-arc-teryx-bird-head-toque-sea-salt.html": {
     "name": "SOLD OUT",
     "url": "https://graduatestore.fr/en/headwear/32109-arc-teryx-bird-head-toque-sea-salt.html",
@@ -587,6 +592,11 @@
   "https://graduatestore.fr/en/headwear/32111-arc-teryx-bird-head-toque-blurple.html": {
     "name": "SOLD OUT",
     "url": "https://graduatestore.fr/en/headwear/32111-arc-teryx-bird-head-toque-blurple.html",
+    "source": "Graduate Store"
+  },
+  "https://graduatestore.fr/en/jacket/32112-arc-teryx-beta-sl-jacket-dark-jade.html": {
+    "name": "SOLD OUT",
+    "url": "https://graduatestore.fr/en/jacket/32112-arc-teryx-beta-sl-jacket-dark-jade.html",
     "source": "Graduate Store"
   },
   "https://graduatestore.fr/en/jacket/31921-arc-teryx-beta-sl-jacket-cloud.html": {
