@@ -19,14 +19,14 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-cerium-vest-m-black",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/gamma-jacket-m-black": {
-    "name": "Gamma Jacket M Black",
-    "url": "https://vallgatan12.com/en/products/gamma-jacket-m-black",
-    "source": "Vallgatan 12 - Page 1"
-  },
   "https://vallgatan12.com/en/products/beta-sl-jacket-w-night-rose": {
     "name": "Beta SL Jacket W Night Rose",
     "url": "https://vallgatan12.com/en/products/beta-sl-jacket-w-night-rose",
+    "source": "Vallgatan 12 - Page 1"
+  },
+  "https://vallgatan12.com/en/products/gamma-jacket-m-black": {
+    "name": "Gamma Jacket M Black",
+    "url": "https://vallgatan12.com/en/products/gamma-jacket-m-black",
     "source": "Vallgatan 12 - Page 1"
   },
   "https://vallgatan12.com/en/products/covert-vest-m-dark-jade-heather": {
@@ -69,9 +69,9 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-atom-hoody-m-black",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/arcteryx-norvan-ld-4-gtx-shoes-m-blackblack": {
-    "name": "Norvan Ld 4 Gtx Shoes M Black/Black",
-    "url": "https://vallgatan12.com/en/products/arcteryx-norvan-ld-4-gtx-shoes-m-blackblack",
+  "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-mongoose": {
+    "name": "Beta Jacket M Mongoose",
+    "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-mongoose",
     "source": "Vallgatan 12 - Page 1"
   },
   "https://vallgatan12.com/en/products/arcteryx-covert-cardigan-m-mongooseheather": {
@@ -84,19 +84,14 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-mongoose": {
-    "name": "Beta Jacket M Mongoose",
-    "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-mongoose",
-    "source": "Vallgatan 12 - Page 1"
-  },
   "https://vallgatan12.com/en/products/arcteryx-bird-word-toque-24k-black": {
     "name": "Bird Word Toque 24K Black",
     "url": "https://vallgatan12.com/en/products/arcteryx-bird-word-toque-24k-black",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black-sapphire": {
-    "name": "Beta Jacket M Black Sapphire",
-    "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black-sapphire",
+  "https://vallgatan12.com/en/products/arcteryx-norvan-ld-4-gtx-shoes-m-blackblack": {
+    "name": "Norvan Ld 4 Gtx Shoes M Black/Black",
+    "url": "https://vallgatan12.com/en/products/arcteryx-norvan-ld-4-gtx-shoes-m-blackblack",
     "source": "Vallgatan 12 - Page 1"
   },
   "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-alpine-rose-ii": {
@@ -104,19 +99,24 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-alpine-rose-ii",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/arcteryx-squamish-hoody-m-black-sapphire": {
-    "name": "Squamish Hoody M Black Sapphire",
-    "url": "https://vallgatan12.com/en/products/arcteryx-squamish-hoody-m-black-sapphire",
-    "source": "Vallgatan 12 - Page 1"
-  },
   "https://vallgatan12.com/en/products/arcteryx-gamma-pant-m-black": {
     "name": "Gamma Pant M Black",
     "url": "https://vallgatan12.com/en/products/arcteryx-gamma-pant-m-black",
     "source": "Vallgatan 12 - Page 1"
   },
+  "https://vallgatan12.com/en/products/arcteryx-squamish-hoody-m-black-sapphire": {
+    "name": "Squamish Hoody M Black Sapphire",
+    "url": "https://vallgatan12.com/en/products/arcteryx-squamish-hoody-m-black-sapphire",
+    "source": "Vallgatan 12 - Page 1"
+  },
   "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-black": {
     "name": "Beta Jacket W Black",
     "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-black",
+    "source": "Vallgatan 12 - Page 1"
+  },
+  "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black-sapphire": {
+    "name": "Beta Jacket M Black Sapphire",
+    "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black-sapphire",
     "source": "Vallgatan 12 - Page 1"
   },
   "https://vallgatan12.com/en/products/arcteryx-atom-hoody-m-mongoosebracken": {
@@ -648,5 +648,50 @@
     "name": "How does Arc'Teryx size ?",
     "url": "https://graduatestore.fr/en/content/96-how-does-arc-teryx-size",
     "source": "Graduate Store"
+  },
+  "https://www.liviosport.it/en/content/10-shops": {
+    "name": "Our Shops",
+    "url": "https://www.liviosport.it/en/content/10-shops",
+    "source": "Livio Sport - Page 4"
+  },
+  "https://www.liviosport.it/en/content/9-privacy-policy": {
+    "name": "Privacy Policy",
+    "url": "https://www.liviosport.it/en/content/9-privacy-policy",
+    "source": "Livio Sport - Page 4"
+  },
+  "https://www.liviosport.it/en/content/1-delivery": {
+    "name": "Delivery",
+    "url": "https://www.liviosport.it/en/content/1-delivery",
+    "source": "Livio Sport - Page 4"
+  },
+  "https://www.liviosport.it/en/content/5-secure-payment": {
+    "name": "Secure Payment",
+    "url": "https://www.liviosport.it/en/content/5-secure-payment",
+    "source": "Livio Sport - Page 4"
+  },
+  "https://www.liviosport.it/en/content/3-terms-of-use": {
+    "name": "General Conditions of Sale",
+    "url": "https://www.liviosport.it/en/content/3-terms-of-use",
+    "source": "Livio Sport - Page 4"
+  },
+  "https://www.liviosport.it/en/content/12-size-guide": {
+    "name": "Size Guide",
+    "url": "https://www.liviosport.it/en/content/12-size-guide",
+    "source": "Livio Sport - Page 4"
+  },
+  "https://www.liviosport.it/en/content/6-return-policy": {
+    "name": "Return",
+    "url": "https://www.liviosport.it/en/content/6-return-policy",
+    "source": "Livio Sport - Page 4"
+  },
+  "https://www.liviosport.it/en/content/2-legal": {
+    "name": "Legal Notes",
+    "url": "https://www.liviosport.it/en/content/2-legal",
+    "source": "Livio Sport - Page 4"
+  },
+  "https://www.liviosport.it/it/content/13-credits": {
+    "name": "Credits",
+    "url": "https://www.liviosport.it/it/content/13-credits",
+    "source": "Livio Sport - Page 4"
   }
 }
