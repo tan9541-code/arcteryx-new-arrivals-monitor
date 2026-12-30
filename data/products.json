@@ -1,14 +1,4 @@
 {
-  "https://vallgatan12.com/en/products/arcteryx-bird-head-toque-blurplekasumi": {
-    "name": "Bird Head Toque Blurple/Kasumi",
-    "url": "https://vallgatan12.com/en/products/arcteryx-bird-head-toque-blurplekasumi",
-    "source": "Vallgatan 12 - Page 1"
-  },
-  "https://vallgatan12.com/en/products/arcteryx-atom-jacket-m-black": {
-    "name": "Atom Jacket M Black",
-    "url": "https://vallgatan12.com/en/products/arcteryx-atom-jacket-m-black",
-    "source": "Vallgatan 12 - Page 1"
-  },
   "https://vallgatan12.com/en/products/bird-head-toque-sea-salt-kasumi": {
     "name": "Bird Head Toque Sea Salt/Kasumi",
     "url": "https://vallgatan12.com/en/products/bird-head-toque-sea-salt-kasumi",
@@ -19,14 +9,14 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-thorium-hoody-m-black",
     "source": "Vallgatan 12 - Page 1"
   },
+  "https://vallgatan12.com/en/products/arcteryx-atom-jacket-m-black": {
+    "name": "Atom Jacket M Black",
+    "url": "https://vallgatan12.com/en/products/arcteryx-atom-jacket-m-black",
+    "source": "Vallgatan 12 - Page 1"
+  },
   "https://vallgatan12.com/en/products/atom-jacket-w-alpine-rose": {
     "name": "Atom Jacket W Alpine Rose",
     "url": "https://vallgatan12.com/en/products/atom-jacket-w-alpine-rose",
-    "source": "Vallgatan 12 - Page 1"
-  },
-  "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-black": {
-    "name": "Beta Jacket W Black",
-    "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-black",
     "source": "Vallgatan 12 - Page 1"
   },
   "https://vallgatan12.com/en/products/gamma-jacket-m-black": {
@@ -37,6 +27,11 @@
   "https://vallgatan12.com/en/products/covert-vest-m-dark-jade-heather": {
     "name": "Covert Vest M Dark Jade Heather",
     "url": "https://vallgatan12.com/en/products/covert-vest-m-dark-jade-heather",
+    "source": "Vallgatan 12 - Page 1"
+  },
+  "https://vallgatan12.com/en/products/arcteryx-bird-word-toque-24k-black": {
+    "name": "Bird Word Toque 24K Black",
+    "url": "https://vallgatan12.com/en/products/arcteryx-bird-word-toque-24k-black",
     "source": "Vallgatan 12 - Page 1"
   },
   "https://vallgatan12.com/en/products/grotto-toque-moondrop-mallow": {
@@ -54,24 +49,14 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-cerium-vest-m-black",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/arcteryx-atom-hoody-m-black": {
-    "name": "Atom Hoody M Black",
-    "url": "https://vallgatan12.com/en/products/arcteryx-atom-hoody-m-black",
-    "source": "Vallgatan 12 - Page 1"
-  },
-  "https://vallgatan12.com/en/products/arcteryx-bird-word-toque-24k-black": {
-    "name": "Bird Word Toque 24K Black",
-    "url": "https://vallgatan12.com/en/products/arcteryx-bird-word-toque-24k-black",
-    "source": "Vallgatan 12 - Page 1"
-  },
   "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-mongoose": {
     "name": "Beta Jacket M Mongoose",
     "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-mongoose",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-alpine-rose-ii": {
-    "name": "Beta Jacket W Alpine Rose II",
-    "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-alpine-rose-ii",
+  "https://vallgatan12.com/en/products/arcteryx-atom-hoody-m-black": {
+    "name": "Atom Hoody M Black",
+    "url": "https://vallgatan12.com/en/products/arcteryx-atom-hoody-m-black",
     "source": "Vallgatan 12 - Page 1"
   },
   "https://vallgatan12.com/en/products/arcteryx-covert-cardigan-m-mongooseheather": {
@@ -79,19 +64,29 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-covert-cardigan-m-mongooseheather",
     "source": "Vallgatan 12 - Page 1"
   },
+  "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-alpine-rose-ii": {
+    "name": "Beta Jacket W Alpine Rose II",
+    "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-alpine-rose-ii",
+    "source": "Vallgatan 12 - Page 1"
+  },
+  "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-black": {
+    "name": "Beta Jacket W Black",
+    "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-black",
+    "source": "Vallgatan 12 - Page 1"
+  },
   "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black": {
     "name": "Beta Jacket M Black",
     "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/arcteryx-postour-boots-m-sl-ultimagraphite": {
-    "name": "Postour Boots M SL Ultima/Graphite",
-    "url": "https://vallgatan12.com/en/products/arcteryx-postour-boots-m-sl-ultimagraphite",
-    "source": "Vallgatan 12 - Page 1"
-  },
   "https://vallgatan12.com/en/products/arcteryx-norvan-ld-4-gtx-shoes-m-blackblack": {
     "name": "Norvan Ld 4 Gtx Shoes M Black/Black",
     "url": "https://vallgatan12.com/en/products/arcteryx-norvan-ld-4-gtx-shoes-m-blackblack",
+    "source": "Vallgatan 12 - Page 1"
+  },
+  "https://vallgatan12.com/en/products/arcteryx-postour-boots-m-sl-ultimagraphite": {
+    "name": "Postour Boots M SL Ultima/Graphite",
+    "url": "https://vallgatan12.com/en/products/arcteryx-postour-boots-m-sl-ultimagraphite",
     "source": "Vallgatan 12 - Page 1"
   },
   "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black-sapphire": {
@@ -139,6 +134,11 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-gamma-lightweight-hoody-m-dk-stratus",
     "source": "Vallgatan 12 - Page 1"
   },
+  "https://vallgatan12.com/en/products/arcteryx-squamish-hoody-m-sea-salt": {
+    "name": "Squamish Hoody M Sea Salt",
+    "url": "https://vallgatan12.com/en/products/arcteryx-squamish-hoody-m-sea-salt",
+    "source": "Vallgatan 12 - Page 1"
+  },
   "https://vallgatan12.com/en/policies/privacy-policy": {
     "name": "Privacy Policy",
     "url": "https://vallgatan12.com/en/policies/privacy-policy",
@@ -152,11 +152,6 @@
   "https://vallgatan12.com/en/policies/terms-of-service": {
     "name": "Terms of Use",
     "url": "https://vallgatan12.com/en/policies/terms-of-service",
-    "source": "Vallgatan 12 - Page 2"
-  },
-  "https://vallgatan12.com/en/products/arcteryx-squamish-hoody-m-sea-salt": {
-    "name": "Squamish Hoody M Sea Salt",
-    "url": "https://vallgatan12.com/en/products/arcteryx-squamish-hoody-m-sea-salt",
     "source": "Vallgatan 12 - Page 2"
   },
   "https://vallgatan12.com/en/products/arcteryx-clarkia-cotton-pant-w-wide-leg-mongoose": {
