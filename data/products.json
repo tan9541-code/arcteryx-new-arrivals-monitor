@@ -34,6 +34,11 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-atom-hoody-m-black",
     "source": "Vallgatan 12 - Page 1"
   },
+  "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black": {
+    "name": "Beta Jacket M Black",
+    "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black",
+    "source": "Vallgatan 12 - Page 1"
+  },
   "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-mongoose": {
     "name": "Beta Jacket M Mongoose",
     "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-mongoose",
@@ -44,19 +49,14 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-covert-cardigan-m-mongooseheather",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/arcteryx-bird-word-toque-24k-black": {
-    "name": "Bird Word Toque 24K Black",
-    "url": "https://vallgatan12.com/en/products/arcteryx-bird-word-toque-24k-black",
-    "source": "Vallgatan 12 - Page 1"
-  },
   "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-alpine-rose-ii": {
     "name": "Beta Jacket W Alpine Rose II",
     "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-alpine-rose-ii",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black": {
-    "name": "Beta Jacket M Black",
-    "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black",
+  "https://vallgatan12.com/en/products/arcteryx-postour-boots-m-sl-ultimagraphite": {
+    "name": "Postour Boots M SL Ultima/Graphite",
+    "url": "https://vallgatan12.com/en/products/arcteryx-postour-boots-m-sl-ultimagraphite",
     "source": "Vallgatan 12 - Page 1"
   },
   "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-black": {
@@ -64,9 +64,14 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-w-black",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/arcteryx-postour-boots-m-sl-ultimagraphite": {
-    "name": "Postour Boots M SL Ultima/Graphite",
-    "url": "https://vallgatan12.com/en/products/arcteryx-postour-boots-m-sl-ultimagraphite",
+  "https://vallgatan12.com/en/products/arcteryx-bird-word-toque-24k-black": {
+    "name": "Bird Word Toque 24K Black",
+    "url": "https://vallgatan12.com/en/products/arcteryx-bird-word-toque-24k-black",
+    "source": "Vallgatan 12 - Page 1"
+  },
+  "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black-sapphire": {
+    "name": "Beta Jacket M Black Sapphire",
+    "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black-sapphire",
     "source": "Vallgatan 12 - Page 1"
   },
   "https://vallgatan12.com/en/products/arcteryx-norvan-ld-4-gtx-shoes-m-blackblack": {
@@ -82,11 +87,6 @@
   "https://vallgatan12.com/en/products/arcteryx-gamma-pant-m-black": {
     "name": "Gamma Pant M Black",
     "url": "https://vallgatan12.com/en/products/arcteryx-gamma-pant-m-black",
-    "source": "Vallgatan 12 - Page 1"
-  },
-  "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black-sapphire": {
-    "name": "Beta Jacket M Black Sapphire",
-    "url": "https://vallgatan12.com/en/products/arcteryx-beta-jacket-m-black-sapphire",
     "source": "Vallgatan 12 - Page 1"
   },
   "https://vallgatan12.com/en/products/arcteryx-squamish-hoody-m-blurple": {
@@ -114,11 +114,6 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-gamma-mx-hoody-m-brackenmongoose",
     "source": "Vallgatan 12 - Page 1"
   },
-  "https://vallgatan12.com/en/products/arcteryx-gamma-lightweight-hoody-m-dk-stratus": {
-    "name": "Gamma Lightweight Hoody M Dk Stratus",
-    "url": "https://vallgatan12.com/en/products/arcteryx-gamma-lightweight-hoody-m-dk-stratus",
-    "source": "Vallgatan 12 - Page 1"
-  },
   "https://vallgatan12.com/en/products/arcteryx-clarkia-cotton-pant-w-wide-leg-mongoose": {
     "name": "Clarkia Cotton Pant W Wide Leg Mongoose",
     "url": "https://vallgatan12.com/en/products/arcteryx-clarkia-cotton-pant-w-wide-leg-mongoose",
@@ -139,6 +134,11 @@
     "url": "https://vallgatan12.com/en/products/arcteryx-sinsolo-bandana-mantis",
     "source": "Vallgatan 12 - Page 1"
   },
+  "https://vallgatan12.com/en/products/arcteryx-mantis-1-waist-pack-runesea-salt": {
+    "name": "Mantis 1 Waist Pack Rune/Sea Salt",
+    "url": "https://vallgatan12.com/en/products/arcteryx-mantis-1-waist-pack-runesea-salt",
+    "source": "Vallgatan 12 - Page 1"
+  },
   "https://vallgatan12.com/en/policies/privacy-policy": {
     "name": "Privacy Policy",
     "url": "https://vallgatan12.com/en/policies/privacy-policy",
@@ -152,11 +152,6 @@
   "https://vallgatan12.com/en/policies/terms-of-service": {
     "name": "Terms of Use",
     "url": "https://vallgatan12.com/en/policies/terms-of-service",
-    "source": "Vallgatan 12 - Page 2"
-  },
-  "https://vallgatan12.com/en/products/arcteryx-mantis-1-waist-pack-runesea-salt": {
-    "name": "Mantis 1 Waist Pack Rune/Sea Salt",
-    "url": "https://vallgatan12.com/en/products/arcteryx-mantis-1-waist-pack-runesea-salt",
     "source": "Vallgatan 12 - Page 2"
   },
   "https://vallgatan12.com/en/products/arcteryx-sylan-2-m-shoes-graphitegraphite": {
@@ -409,21 +404,6 @@
     "url": "https://labelsfashion.com/products/kragg-cttn-ss-m-x000008464-24k-black",
     "source": "Labels Fashion - Page 1"
   },
-  "https://labelsfashion.com/products/atom-hdy-m-x000009556-black": {
-    "name": "Atom Hoody M",
-    "url": "https://labelsfashion.com/products/atom-hdy-m-x000009556-black",
-    "source": "Labels Fashion - Page 1"
-  },
-  "https://labelsfashion.com/products/kragg-slctn-brd-ss-m-x00000953-5015-white-light-black": {
-    "name": "Kragg SS Tee",
-    "url": "https://labelsfashion.com/products/kragg-slctn-brd-ss-m-x00000953-5015-white-light-black",
-    "source": "Labels Fashion - Page 1"
-  },
-  "https://labelsfashion.com/products/kragg-slctn-tl-ls-m-x00000953-7002-blk-arsk": {
-    "name": "Kragg LS Tee",
-    "url": "https://labelsfashion.com/products/kragg-slctn-tl-ls-m-x00000953-7002-blk-arsk",
-    "source": "Labels Fashion - Page 1"
-  },
   "https://labelsfashion.com/products/kyanite-hdy-m-x000008446-cloud": {
     "name": "Kyanite Hoody M",
     "url": "https://labelsfashion.com/products/kyanite-hdy-m-x000008446-cloud",
@@ -432,11 +412,6 @@
   "https://labelsfashion.com/products/beta-jkt-m-x000010868-black": {
     "name": "Beta Jacket M",
     "url": "https://labelsfashion.com/products/beta-jkt-m-x000010868-black",
-    "source": "Labels Fashion - Page 1"
-  },
-  "https://labelsfashion.com/products/beta-sv-jkt-m-x00001028-tatsu-mantis": {
-    "name": "Beta SV Jacket M",
-    "url": "https://labelsfashion.com/products/beta-sv-jkt-m-x00001028-tatsu-mantis",
     "source": "Labels Fashion - Page 1"
   },
   "https://www.behindthepines.eu/products/beyond-medals-pro-tech-jacket-3l-l-blue": {
